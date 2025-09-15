@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+/* Ensure toastr is always on top */
+#toast-container, .toast {
+  z-index: 12000 !important;
+}
+.toast-top-right {
+  top: 1rem !important;
+  right: 1rem !important;
+  z-index: 15000 !important; /* must be above modals */
+}
+.toast {
+  z-index: 15000 !important;
+}
+
+
+.toast {
+  z-index: 15000 !important;
+}
